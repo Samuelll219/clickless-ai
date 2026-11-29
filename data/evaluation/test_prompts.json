@@ -42,7 +42,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added 'potato' (narrows category)"
   },
@@ -89,7 +90,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: 'veg' ambiguous (vegan vs vegetarian)"
   },
@@ -132,7 +134,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: narrowed to almonds"
   },
@@ -173,7 +176,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added '100%'"
   },
@@ -215,7 +219,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added 'USDA-certified', 'whole wheat'"
   },
@@ -250,7 +255,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added 'organic'"
   },
@@ -287,7 +293,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -325,7 +332,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -361,7 +369,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added vague price preference"
   },
@@ -409,7 +418,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added 'organic, vegan'"
   },
@@ -445,7 +455,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: turned allergen exclusion into 'gluten-free' label"
   },
@@ -488,7 +499,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added 'dark', 'bars', '$5' cap"
   },
@@ -532,7 +544,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: split into two products (brown rice + quinoa); spec changed organic->non_gmo to avoid duplicating dev prompt #12"
   },
@@ -569,7 +582,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added organic, non-GMO, $3.50, size"
   },
@@ -615,7 +629,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -664,7 +679,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -701,7 +717,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added size and '2%'"
   },
@@ -736,7 +753,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: narrowed to almond butter, added 'other common allergens'"
   },
@@ -776,7 +794,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: 'non-dairy' could be read as an extra milk exclusion"
   },
@@ -863,7 +882,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added gluten-free and $3 cap"
   },
@@ -904,7 +924,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: changed to organic sparkling water, $3.50"
   },
@@ -948,7 +969,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: invented multiple milk products and attributes"
   },
@@ -983,7 +1005,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: dropped tea, added $10 cap and size"
   },
@@ -1017,7 +1040,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added 'potato'"
   },
@@ -1057,7 +1081,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -1092,7 +1117,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: 'preferably' weakened the price cap"
   },
@@ -1127,7 +1153,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -1161,7 +1188,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added 'preferably creamy'"
   },
@@ -1199,7 +1227,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -1241,7 +1270,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -1279,7 +1309,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -1312,7 +1343,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: narrowed to bars"
   },
@@ -1349,7 +1381,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: narrowed to almonds"
   },
@@ -1393,7 +1426,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -1433,7 +1467,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added '2 lbs of brown rice', vague price"
   },
@@ -1470,7 +1505,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -1513,7 +1549,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added gluten-free"
   },
@@ -1547,7 +1584,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -1584,7 +1622,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: narrowed to orange juice"
   },
@@ -1624,7 +1663,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: dropped the $8 cap ('affordable')"
   },
@@ -1667,7 +1707,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -1703,7 +1744,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: changed cap to $3.99, added '2%'"
   },
@@ -1742,7 +1784,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: changed category to spices and oils"
   },
@@ -1865,7 +1908,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added crunchy, gluten-free, $5 cap"
   },
@@ -1902,7 +1946,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added size and 'non-dairy'"
   },
@@ -1942,7 +1987,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added 'potato'"
   },
@@ -1981,7 +2027,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2028,7 +2075,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: 'veggie' ambiguous"
   },
@@ -2067,7 +2115,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2110,7 +2159,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2148,7 +2198,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2190,7 +2241,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: dropped 'vegan', added 'non-dairy'"
   },
@@ -2224,7 +2276,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2259,7 +2312,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2300,7 +2354,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2341,7 +2396,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2376,7 +2432,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2413,7 +2470,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: 'would be great' weakened the price cap"
   },
@@ -2449,7 +2507,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2487,7 +2546,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2523,7 +2583,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2557,7 +2618,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: dropped tea"
   },
@@ -2592,7 +2654,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: narrowed to rice"
   },
@@ -2629,7 +2692,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: narrowed to bars"
   },
@@ -2665,7 +2729,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2700,7 +2765,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: dropped vegan as product property; allergen became 'gluten-free'"
   },
@@ -2736,7 +2802,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2783,7 +2850,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2819,7 +2887,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: allergen became 'gluten-free'; 'around' blurred cap"
   },
@@ -2855,7 +2924,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -2885,7 +2955,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: narrowed to mozzarella 'alternative'"
   },
@@ -2915,7 +2986,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: invented coconut/almond, organic, $4, 3 cups"
   },
@@ -2945,7 +3017,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added $4 cap"
   },
@@ -2973,7 +3046,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: added gluten-free and fair trade"
   },
@@ -3001,7 +3075,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: narrowed to almonds/pumpkin seeds; 'total' changed price semantics"
   },
@@ -3032,7 +3107,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -3063,7 +3139,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -3096,7 +3173,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -3130,7 +3208,8 @@
     "source": "template+paraphrase",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": ""
   },
@@ -3160,7 +3239,8 @@
     "source": "template+paraphrase+manual_edit",
     "paraphrase_model": "llama3.1:8b",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "notes": "manual correction: invented almond/soy milk, organic, non-GMO, $4"
   }

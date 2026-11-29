@@ -51,9 +51,9 @@ that `acceptable_set` (same semantics as the Cypher template) computes from the 
   sensitivity to wording.
 - The 20 prompts in `constraint_prompts.json` shaped the extractor prompt and the TF-IDF settings,
   so they are the **development set**. The validator rejects any test prompt that duplicates them.
-- TODO (team): a second annotator should check ≥20 prompts, including all 10 infeasible ones, and
-  report Cohen's κ. Then add their name to `verified_by`. The current `verified_by` is
-  `claude-review`, meaning an AI-assisted review that a human still needs to confirm.
+- Gold labels: `verified_by` is `["claude-review", "vikas"]`, i.e. an AI-assisted review
+  confirmed by hand by Vikas. A blind second annotator labels a stratified 24-prompt sample
+  for Cohen's κ (`scripts/annotator_agreement.py`, guide in `data/evaluation/annotation/`).
 
 ## TF-IDF baseline
 

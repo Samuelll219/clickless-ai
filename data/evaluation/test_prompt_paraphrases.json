@@ -6,7 +6,8 @@
     "note": "manual correction: added 'potato' (narrows category)",
     "original": "I need to get some gluten-free potato chips, can you grab a bag of those for me?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T02": {
@@ -16,7 +17,8 @@
     "note": "manual correction: 'veg' ambiguous (vegan vs vegetarian)",
     "original": "Can I add 2 packs of veg cookies to my order?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T03": {
@@ -26,7 +28,8 @@
     "note": "manual correction: narrowed to almonds",
     "original": "I need to add some kosher-certified almonds.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T04": {
@@ -36,7 +39,8 @@
     "note": "manual correction: added '100%'",
     "original": "I need a 100% juice that's labeled no-added-sugar, please.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T05": {
@@ -46,7 +50,8 @@
     "note": "manual correction: added 'USDA-certified', 'whole wheat'",
     "original": "Can I get 2 loaves of USDA-certified organic whole wheat bread, please?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T06": {
@@ -56,7 +61,8 @@
     "note": "manual correction: added 'organic'",
     "original": "Can I get some organic yogurt, please? It needs to be under $3.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T07": {
@@ -65,7 +71,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T08": {
@@ -74,7 +81,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T09": {
@@ -84,7 +92,8 @@
     "note": "manual correction: added vague price preference",
     "original": "Need to add a kosher cheese to my shopping list. Can you suggest a kosher option that's within the usual price range?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T10": {
@@ -94,7 +103,8 @@
     "note": "manual correction: added 'organic, vegan'",
     "original": "I need organic, vegan snack bars that don't contain peanuts, can you add those to my cart?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T11": {
@@ -104,7 +114,8 @@
     "note": "manual correction: turned allergen exclusion into 'gluten-free' label",
     "original": "Can I add a gluten-free cracker option to my order?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T12": {
@@ -114,7 +125,8 @@
     "note": "manual correction: added 'dark', 'bars', '$5' cap",
     "original": "I need 2 packs of dark chocolate bars, no milk added, under $5.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T13": {
@@ -124,7 +136,8 @@
     "note": "manual correction: split into two products (brown rice + quinoa); spec changed organic->non_gmo to avoid duplicating dev prompt #12",
     "original": "Hey, can you please add some organic brown rice to my cart? And I'd like to get some organic quinoa as well, thanks.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T14": {
@@ -134,7 +147,8 @@
     "note": "manual correction: added organic, non-GMO, $3.50, size",
     "original": "I need a vegan pasta sauce, organic and non-GMO, under $3.50 for a 25oz jar.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T15": {
@@ -143,7 +157,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T16": {
@@ -152,7 +167,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T17": {
@@ -162,7 +178,8 @@
     "note": "manual correction: added size and '2%'",
     "original": "Can I get a 2-gallon container of lactose-free 2% milk, please?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T18": {
@@ -172,7 +189,8 @@
     "note": "manual correction: narrowed to almond butter, added 'other common allergens'",
     "original": "I need a jar of almond butter that's free from peanuts and other common allergens.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T19": {
@@ -181,7 +199,8 @@
     "edited": true,
     "note": "manual correction: 'non-dairy' could be read as an extra milk exclusion",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "original": "I need a non-dairy milk alternative that's free from tree nuts, is there a plant-based milk option available that fits this criteria?"
   },
@@ -192,7 +211,8 @@
     "note": "manual correction: added gluten-free and $3 cap",
     "original": "I need gluten-free vegan snack options under $3, please.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T21": {
@@ -202,7 +222,8 @@
     "note": "manual correction: changed to organic sparkling water, $3.50",
     "original": "Can I grab two packs of organic sparkling water for $3.50 or less?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T22": {
@@ -212,7 +233,8 @@
     "note": "manual correction: invented multiple milk products and attributes",
     "original": "I need organic whole milk, 2% organic milk, and 4% organic milk, all non-homogenized, in half-gallon sizes, please.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T23": {
@@ -222,7 +244,8 @@
     "note": "manual correction: dropped tea, added $10 cap and size",
     "original": "I need organic coffee that's under $10 and a half pound in size.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T24": {
@@ -232,7 +255,8 @@
     "note": "manual correction: added 'potato'",
     "original": "Hey, can you add a bag of vegan potato chips to my order? They need to be under $4.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T25": {
@@ -241,7 +265,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T26": {
@@ -251,7 +276,8 @@
     "note": "manual correction: 'preferably' weakened the price cap",
     "original": "Can you add 2 packs of lactose-free yogurt, preferably under $6, to my cart please?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T27": {
@@ -260,7 +286,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T28": {
@@ -270,7 +297,8 @@
     "note": "manual correction: added 'preferably creamy'",
     "original": "I need some organic nut butter that's under $8, preferably creamy, can you add that to my cart?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T29": {
@@ -279,7 +307,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T30": {
@@ -288,7 +317,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T31": {
@@ -297,7 +327,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T32": {
@@ -306,7 +337,8 @@
     "edited": true,
     "note": "manual correction: narrowed to bars",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "original": "Need to grab a fair-trade chocolate bar, can you add one that's under $6 to my cart?"
   },
@@ -317,7 +349,8 @@
     "note": "manual correction: narrowed to almonds",
     "original": "I need organic almonds, 2 packs, under $10 please.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T34": {
@@ -326,7 +359,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T35": {
@@ -336,7 +370,8 @@
     "note": "manual correction: added '2 lbs of brown rice', vague price",
     "original": "I need some gluten-free non-GMO rice or grains, preferably something relatively inexpensive, can I get 2 lbs of brown rice, that's a good option.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T36": {
@@ -345,7 +380,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T37": {
@@ -355,7 +391,8 @@
     "note": "manual correction: added gluten-free",
     "original": "Need a pasta sauce that's milk-free, can I add a gluten-free option for under $6?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T38": {
@@ -364,7 +401,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T39": {
@@ -374,7 +412,8 @@
     "note": "manual correction: narrowed to orange juice",
     "original": "Hey, can you add a bottle of vegan orange juice that's under $5 to my cart, please?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T40": {
@@ -384,7 +423,8 @@
     "note": "manual correction: dropped the $8 cap ('affordable')",
     "original": "I need some affordable vegan coffee or tea options - can you add a few to my cart?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T41": {
@@ -393,7 +433,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T42": {
@@ -403,7 +444,8 @@
     "note": "manual correction: changed cap to $3.99, added '2%'",
     "original": "Can I get the organic 2% milk for $3.99 or less, please?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T43": {
@@ -413,7 +455,8 @@
     "note": "manual correction: changed category to spices and oils",
     "original": "Can I get some kosher spices and oils that are under $4, thanks!",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T44": {
@@ -423,7 +466,8 @@
     "note": "manual correction: added crunchy, gluten-free, $5 cap",
     "original": "I need to add 3 packs of nut-free snacks to my order, preferably something crunchy, gluten-free and under $5.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T45": {
@@ -433,7 +477,8 @@
     "note": "manual correction: added size and 'non-dairy'",
     "original": "I need a 1L non-dairy milk that's vegan, no added sugar, and plant-based. Can you add one of those to my cart please?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T46": {
@@ -442,7 +487,8 @@
     "edited": true,
     "note": "manual correction: added 'potato'",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ],
     "original": "Can I add kosher certified potato chips to my list that don't contain milk?"
   },
@@ -452,7 +498,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T48": {
@@ -462,7 +509,8 @@
     "note": "manual correction: 'veggie' ambiguous",
     "original": "Need 2 packs of veggie cookies, no nuts, can you grab those for me?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T49": {
@@ -471,7 +519,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T50": {
@@ -480,7 +529,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T51": {
@@ -489,7 +539,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T52": {
@@ -499,7 +550,8 @@
     "note": "manual correction: dropped 'vegan', added 'non-dairy'",
     "original": "I need 2 cartons of organic, non-dairy, soy-free plant-based milk, please.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T53": {
@@ -508,7 +560,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T54": {
@@ -517,7 +570,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T55": {
@@ -526,7 +580,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T56": {
@@ -535,7 +590,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T57": {
@@ -544,7 +600,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T58": {
@@ -554,7 +611,8 @@
     "note": "manual correction: 'would be great' weakened the price cap",
     "original": "Hey, can you grab 4 packs of vegan non-GMO pasta, please? Something under $4 per pack would be great, thanks!",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T59": {
@@ -563,7 +621,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T60": {
@@ -572,7 +631,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T61": {
@@ -581,7 +641,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T62": {
@@ -591,7 +652,8 @@
     "note": "manual correction: dropped tea",
     "original": "I need a pack of organic vegan coffee that's less than $12.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T63": {
@@ -601,7 +663,8 @@
     "note": "manual correction: narrowed to rice",
     "original": "I need some organic vegan gluten-free rice options, can you add a few bags to my cart?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T64": {
@@ -611,7 +674,8 @@
     "note": "manual correction: narrowed to bars",
     "original": "Hey, can you grab a vegan chocolate bar without soy? I'm looking for something under $6.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T65": {
@@ -620,7 +684,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T66": {
@@ -630,7 +695,8 @@
     "note": "manual correction: dropped vegan as product property; allergen became 'gluten-free'",
     "original": "Need to grab some gluten-free pasta for the vegan dish I'm making, can I add 2 packs of those please?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T67": {
@@ -639,7 +705,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T68": {
@@ -648,7 +715,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T69": {
@@ -658,7 +726,8 @@
     "note": "manual correction: allergen became 'gluten-free'; 'around' blurred cap",
     "original": "Can I add a breakfast cereal that's gluten-free and has no added sugar to my cart, something around $7 or less?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T70": {
@@ -667,7 +736,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T71": {
@@ -677,7 +747,8 @@
     "note": "manual correction: narrowed to mozzarella 'alternative'",
     "original": "I'm looking for a vegan mozzarella cheese alternative that's free from animal by-products, can you please add that to my cart?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T72": {
@@ -687,7 +758,8 @@
     "note": "manual correction: invented coconut/almond, organic, $4, 3 cups",
     "original": "I need a non-dairy yogurt, preferably made from coconut or almond milk, and can I get the organic brand, it's around $4 a cup, I need 3 cups.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T73": {
@@ -697,7 +769,8 @@
     "note": "manual correction: added $4 cap",
     "original": "I need a loaf of gluten-free bread that's within the $4 price limit.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T74": {
@@ -707,7 +780,8 @@
     "note": "manual correction: added gluten-free and fair trade",
     "original": "Hey, can you add a pack of gluten-free, fair trade coffee beans for under $4, thanks?",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T75": {
@@ -717,7 +791,8 @@
     "note": "manual correction: narrowed to almonds/pumpkin seeds; 'total' changed price semantics",
     "original": "Hey, can I get 2 packs of almonds or pumpkin seeds, they need to be under $4 total, thanks!",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T76": {
@@ -726,7 +801,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T77": {
@@ -735,7 +811,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T78": {
@@ -744,7 +821,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T79": {
@@ -753,7 +831,8 @@
     "edited": false,
     "note": "",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   },
   "T80": {
@@ -763,7 +842,8 @@
     "note": "manual correction: invented almond/soy milk, organic, non-GMO, $4",
     "original": "I need vegan milk alternatives, please - almond milk and soy milk, both organic and non-GMO, under $4 a half-gallon.",
     "verified_by": [
-      "claude-review"
+      "claude-review",
+      "vikas"
     ]
   }
 }
