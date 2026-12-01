@@ -1,0 +1,55 @@
+{
+ "annotator": "VK",
+ "sheet": "data/evaluation/annotation/second_annotator_sheet.csv",
+ "sample": "data/evaluation/annotation/sample.json",
+ "n_prompts": 24,
+ "fields": {
+  "category": {
+   "kappa": 1.0,
+   "kappa_ci95": [
+    1.0,
+    1.0
+   ],
+   "band": "almost perfect",
+   "prompt_agreement": 1.0
+  },
+  "dietary_tags": {
+   "kappa": 1.0,
+   "kappa_ci95": [
+    1.0,
+    1.0
+   ],
+   "band": "almost perfect",
+   "prompt_agreement": 1.0
+  },
+  "excluded_allergens": {
+   "kappa": 1.0,
+   "kappa_ci95": [
+    1.0,
+    1.0
+   ],
+   "band": "almost perfect",
+   "prompt_agreement": 1.0
+  },
+  "max_price": {
+   "kappa": 1.0,
+   "kappa_ci95": [
+    1.0,
+    1.0
+   ],
+   "band": "almost perfect",
+   "prompt_agreement": 1.0
+  },
+  "quantity": {
+   "kappa": 1.0,
+   "kappa_ci95": [
+    1.0,
+    1.0
+   ],
+   "band": "almost perfect",
+   "prompt_agreement": 1.0
+  }
+ },
+ "exact_json_agreement": 1.0,
+ "disagreements": []
+}
