@@ -1,5 +1,5 @@
 {
- "annotator": "VK",
+ "annotator": "SH",
  "sheet": "data/evaluation/annotation/second_annotator_sheet.csv",
  "sample": "data/evaluation/annotation/sample.json",
  "n_prompts": 24,
